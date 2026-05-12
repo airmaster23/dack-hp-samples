@@ -448,9 +448,14 @@ ul, ol { list-style: none; }
   background: rgba(0, 217, 255, .1);
   padding: 4px 10px;
 }
-.module img {
-  width: 64px; height: 64px;
-  object-fit: contain;
+.module__svg {
+  width: 56px; height: 56px;
+  color: var(--text);
+  transition: color .35s var(--ease), transform .5s var(--ease);
+}
+.module:hover .module__svg {
+  color: var(--cyan-dk);
+  transform: scale(1.08);
 }
 .module h3 {
   font-size: 19px; font-weight: 700; line-height: 1.5;
