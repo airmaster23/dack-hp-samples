@@ -1,0 +1,406 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>有限会社ダック ｜ 兵庫県姫路 図面・古文書スキャン・電子化</title>
+<meta name="description" content="兵庫県姫路市の図面・古文書スキャン専門。0.3秒/枚の高速スキャン、71メガピクセルの高画質、ISO/IEC 27001認証取得。大判製本図面から貴重な歴史資料まで、傷めずに電子化します。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Noto+Sans+JP:wght@300;400;500;700;900&family=Noto+Serif+JP:wght@400;500;700;900&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ========== HEADER ========== -->
+<header class="site-header" id="siteHeader">
+  <div class="container header__inner">
+    <a href="#top" class="logo">
+      <span class="logo__mark">DACK</span>
+      <span class="logo__sub">since 1973</span>
+    </a>
+    <nav class="nav" id="nav">
+      <a href="#about" class="nav__link"><span>About</span><em>私たちについて</em></a>
+      <a href="#services" class="nav__link"><span>Services</span><em>サービス</em></a>
+      <a href="#strength" class="nav__link"><span>Strength</span><em>強み</em></a>
+      <a href="#profile" class="nav__link"><span>Profile</span><em>会社概要</em></a>
+      <a href="#contact" class="nav__link"><span>Contact</span><em>お問い合わせ</em></a>
+    </nav>
+    <a href="#contact" class="header__cta">
+      無料お見積り
+      <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </a>
+    <button class="hamburger" id="hamburger" aria-label="メニュー" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- ========== HERO ========== -->
+<section class="hero" id="top">
+  <div class="hero__grid" aria-hidden="true"></div>
+  <div class="hero__glow hero__glow--gold" aria-hidden="true"></div>
+  <div class="hero__glow hero__glow--dark" aria-hidden="true"></div>
+
+  <div class="container hero__inner">
+    <p class="eyebrow fade-in"><span class="eyebrow__line"></span>Document Digitization Studio</p>
+    <h1 class="hero__title">
+      <span class="hero__title-line fade-in" style="--d:.2s">大判図面も、古文書も、</span>
+      <span class="hero__title-line hero__title-line--accent fade-in" style="--d:.4s">傷めずに、電子化する。</span>
+    </h1>
+    <p class="hero__sub-en fade-in" style="--d:.55s">Large-format Drawings &amp; Historical Documents.<br>Scanned in 0.3 seconds, preserved forever.</p>
+    <p class="hero__lead fade-in" style="--d:.7s">
+      製本されたA1図面も、巻物も、貴重な家系図も。<br>
+      71メガピクセルの非接触スキャナで、紙を一切傷つけずに、<br>
+      ISO/IEC 27001認証の体制で、確かにお預かりします。
+    </p>
+    <div class="hero__cta fade-in" style="--d:.85s">
+      <a href="#contact" class="btn btn--primary">無料お見積りはこちら
+        <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+      <a href="#services" class="btn btn--ghost">サービスを見る</a>
+    </div>
+  </div>
+
+  <div class="hero__scroll" aria-hidden="true">
+    <span>Scroll</span>
+    <i class="hero__scroll-line"></i>
+  </div>
+</section>
+
+<!-- ========== MARQUEE ========== -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee__track">
+    <span>0.3秒スキャン</span><span>·</span>
+    <span>71 Megapixel</span><span>·</span>
+    <span>ISO/IEC 27001 認証</span><span>·</span>
+    <span>創業 1973</span><span>·</span>
+    <span>国立国会図書館 採用実績</span><span>·</span>
+    <span>A1 製本図面 対応</span><span>·</span>
+    <span>0.3秒スキャン</span><span>·</span>
+    <span>71 Megapixel</span><span>·</span>
+    <span>ISO/IEC 27001 認証</span><span>·</span>
+    <span>創業 1973</span><span>·</span>
+    <span>国立国会図書館 採用実績</span><span>·</span>
+    <span>A1 製本図面 対応</span><span>·</span>
+  </div>
+</div>
+
+<!-- ========== 01 ABOUT ========== -->
+<section class="section about" id="about">
+  <div class="container">
+    <p class="section-label fade-in"><span class="section-label__num">01</span>About</p>
+    <div class="about__head">
+      <h2 class="h-serif fade-in">紙の記憶を、<br>未来の資産に変える。</h2>
+      <p class="about__lead fade-in">
+        姫路で50年以上、紙の資料と向き合ってきた私たちは、ただ画像にするだけのスキャン会社ではありません。図面1枚、写真1枚、巻物1巻に込められた価値を見極め、最適な機材と工程で、長く使えるデジタル資産へと変換します。
+      </p>
+    </div>
+
+    <ul class="pillars">
+      <li class="pillar fade-in">
+        <span class="pillar__num">01</span>
+        <svg class="pillar__icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 6v18l12 6" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/><circle cx="24" cy="24" r="18" stroke="currentColor" stroke-width="2" fill="none"/></svg>
+        <h3 class="pillar__title">圧倒的な速度<em>Speed</em></h3>
+        <p class="pillar__body">オーバーヘッドスキャナによる0.3秒/枚・2.2秒サイクル。数千枚規模の図面でも短納期で電子化します。</p>
+      </li>
+      <li class="pillar fade-in" style="--d:.1s">
+        <span class="pillar__num">02</span>
+        <svg class="pillar__icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M8 24l10 10L40 12" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <h3 class="pillar__title">非接触の品質<em>Quality</em></h3>
+        <p class="pillar__body">71メガピクセルCMOSセンサと焦点深度12〜13cm。製本されたA1図面も、開いた状態のままで歪みなく取り込みます。</p>
+      </li>
+      <li class="pillar fade-in" style="--d:.2s">
+        <span class="pillar__num">03</span>
+        <svg class="pillar__icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 6L8 12v12c0 9 7 16 16 18 9-2 16-9 16-18V12L24 6z" stroke="currentColor" stroke-width="2" fill="none" stroke-linejoin="round"/></svg>
+        <h3 class="pillar__title">確かなセキュリティ<em>Security</em></h3>
+        <p class="pillar__body">ISO/IEC 27001:2022、事業継続力強化計画認定、SECURITY ACTION★宣言。企業秘密も自治体文書も安心してお預けいただけます。</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- ========== 02 SERVICES ========== -->
+<section class="section services" id="services">
+  <div class="container">
+    <p class="section-label fade-in"><span class="section-label__num">02</span>Services</p>
+    <h2 class="h-serif services__title fade-in">9つの専門サービス。<br>紙の素材は、すべて引き受けます。</h2>
+
+    <div class="service-grid">
+      <article class="service-card fade-in">
+        <span class="service-card__num">01</span>
+        <img src="images/service-largescan.png" alt="大判図面スキャン" loading="lazy">
+        <h3 class="service-card__title">大判図面スキャン<em>Large-format Scan</em></h3>
+        <p>914mm幅・最大15m長まで対応。A1製本図面も上向きのまま0.3秒/枚で電子化します。</p>
+        <span class="service-card__cta">詳しく見る
+          <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </span>
+      </article>
+
+      <article class="service-card service-card--accent fade-in" style="--d:.05s">
+        <span class="service-card__num">02</span>
+        <img src="images/service-document.jpg" alt="書類・図面の電子化" loading="lazy">
+        <h3 class="service-card__title">書類・図面の電子化<em>Document Digitization</em></h3>
+        <p>大量の保管書類を自動給紙で一括スキャン。PDF・OCR処理まで一貫対応します。</p>
+        <span class="service-card__cta">詳しく見る
+          <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </span>
+      </article>
+
+      <article class="service-card fade-in">
+        <span class="service-card__num">03</span>
+        <img src="images/service-cad.png" alt="CADデータ作成" loading="lazy">
+        <h3 class="service-card__title">CADデータ作成<em>CAD Conversion</em></h3>
+        <p>建築図面・地図をスキャンと同時にAutoCAD形式へトレース。ワンストップで提供します。</p>
+        <span class="service-card__cta">詳しく見る
+          <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </span>
+      </article>
+
+      <article class="service-card fade-in">
+        <span class="service-card__num">04</span>
+        <img src="images/service-history.jpg" alt="古文書・歴史資料" loading="lazy">
+        <h3 class="service-card__title">古文書・歴史資料<em>Historical Documents</em></h3>
+        <p>巻物・家系図・和綴じ本を非接触で。光を当てず、紙を曲げず、原本の状態を守ります。</p>
+        <span class="service-card__cta">詳しく見る
+          <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </span>
+      </article>
+
+      <article class="service-card fade-in">
+        <span class="service-card__num">05</span>
+        <img src="images/service-film.png" alt="写真フィルムスキャン" loading="lazy">
+        <h3 class="service-card__title">写真フィルムスキャン<em>Film Scan</em></h3>
+        <p>35mm・ブローニー・8mm/16mmフィルムまで対応。古い記録を、いま見られる形に。</p>
+        <span class="service-card__cta">詳しく見る
+          <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </span>
+      </article>
+
+      <article class="service-card fade-in">
+        <span class="service-card__num">06</span>
+        <img src="images/service-photo.png" alt="写真サービス" loading="lazy">
+        <h3 class="service-card__title">写真サービス<em>Photo Restoration</em></h3>
+        <p>古写真の復元、生前写真撮影、竣工・舞台撮影まで。写真館50年の経験で対応します。</p>
+        <span class="service-card__cta">詳しく見る
+          <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </span>
+      </article>
+
+      <article class="service-card fade-in">
+        <span class="service-card__num">07</span>
+        <img src="images/service-selfcopy.png" alt="セルフコピー・スキャン" loading="lazy">
+        <h3 class="service-card__title">セルフコピー・スキャン<em>Self Copy &amp; Scan</em></h3>
+        <p>20分2,200円のスキャンし放題プランも。自治会・勉強会・個人利用に最適です。</p>
+        <span class="service-card__cta">詳しく見る
+          <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </span>
+      </article>
+
+      <article class="service-card fade-in">
+        <span class="service-card__num">08</span>
+        <img src="images/service-copy.png" alt="複写サービス" loading="lazy">
+        <h3 class="service-card__title">複写・製本・加工<em>Copy &amp; Binding</em></h3>
+        <p>大判コピー、製本、ラミネート加工までワンストップ。図面の納品形態に合わせて柔軟に。</p>
+        <span class="service-card__cta">詳しく見る
+          <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </span>
+      </article>
+
+      <article class="service-card fade-in">
+        <span class="service-card__num">09</span>
+        <img src="images/service-pdf.jpg" alt="PDFデータ出力" loading="lazy">
+        <h3 class="service-card__title">PDFデータ出力代行<em>PDF Output</em></h3>
+        <p>図面PDF、検索可能PDF、結合・編集まで。納品形式はご要望に合わせて自由に設定します。</p>
+        <span class="service-card__cta">詳しく見る
+          <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </span>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ========== 03 STRENGTH ========== -->
+<section class="section strength" id="strength">
+  <div class="container">
+    <p class="section-label section-label--light fade-in"><span class="section-label__num">03</span>Strength</p>
+    <h2 class="h-serif strength__title fade-in">数字が語る、<br>ダックの本気。</h2>
+
+    <div class="stats">
+      <div class="stat fade-in">
+        <span class="stat__num">0.3<i>sec</i></span>
+        <span class="stat__label">スキャン速度 / 枚</span>
+      </div>
+      <div class="stat fade-in" style="--d:.1s">
+        <span class="stat__num">71<i>MP</i></span>
+        <span class="stat__label">CMOSセンサ画素</span>
+      </div>
+      <div class="stat fade-in" style="--d:.2s">
+        <span class="stat__num">914<i>mm</i></span>
+        <span class="stat__label">対応最大幅</span>
+      </div>
+      <div class="stat fade-in" style="--d:.3s">
+        <span class="stat__num">15<i>m</i></span>
+        <span class="stat__label">対応最大長</span>
+      </div>
+      <div class="stat fade-in" style="--d:.4s">
+        <span class="stat__num">50<i>年+</i></span>
+        <span class="stat__label">創業以来の実績</span>
+      </div>
+      <div class="stat fade-in" style="--d:.5s">
+        <span class="stat__num">ISO<i>27001</i></span>
+        <span class="stat__label">情報セキュリティ認証</span>
+      </div>
+    </div>
+
+    <div class="equipment">
+      <div class="equipment__img fade-in">
+        <img src="images/equipment-overhead.jpg" alt="オーバーヘッドスキャナ book2net FLASH HD A1" loading="lazy">
+      </div>
+      <div class="equipment__body fade-in" style="--d:.1s">
+        <p class="equipment__label">Equipment</p>
+        <h3 class="equipment__title">非接触・高画質を実現する、<br>ドイツ製プロ仕様機材。</h3>
+        <p class="equipment__text">
+          ドイツbook2net社製の高速オーバーヘッドスキャナを中核に、リコーMP W5100、ゼロックスC7785、キャノンDR-G2140を組み合わせ、紙の素材ごとに最適な機材を選定。国立国会図書館でも採用されている機材で、A1製本図面を開いたまま、貴重な巻物を曲げずに電子化します。
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== 04 PROFILE ========== -->
+<section class="section profile" id="profile">
+  <div class="container">
+    <p class="section-label fade-in"><span class="section-label__num">04</span>Profile</p>
+    <h2 class="h-serif profile__title fade-in">姫路で50年以上、<br>紙と向き合ってきた会社。</h2>
+
+    <div class="profile__grid">
+      <div class="profile__visual fade-in">
+        <img src="images/office.jpg" alt="有限会社ダック 社屋外観" loading="lazy">
+        <div class="profile__certs">
+          <img src="images/cert-iso.png" alt="ISO/IEC 27001 認証" loading="lazy">
+          <img src="images/cert-bcp.jpg" alt="事業継続力強化計画認定" loading="lazy">
+          <img src="images/cert-security.png" alt="SECURITY ACTION ★宣言" loading="lazy">
+        </div>
+      </div>
+
+      <div class="profile__body fade-in" style="--d:.1s">
+        <dl class="profile__list">
+          <div><dt>会社名</dt><dd>有限会社 ダック</dd></div>
+          <div><dt>代表者</dt><dd>代表取締役　木原 勝義</dd></div>
+          <div><dt>所在地</dt><dd>〒670-0053<br>兵庫県姫路市南車崎2丁目7番26号</dd></div>
+          <div><dt>創業</dt><dd>1973年4月1日（早川フォトスタジオとして開業）</dd></div>
+          <div><dt>法人化</dt><dd>1978年10月6日</dd></div>
+          <div><dt>事業内容</dt><dd>大判図面・古文書スキャン／CADデータ作成／複写・製本／写真撮影・復元／PDFデータ出力代行</dd></div>
+          <div><dt>認証</dt><dd>ISO/IEC 27001:2022／事業継続力強化計画認定／文書情報管理士（JIIMA）／SECURITY ACTION★宣言</dd></div>
+        </dl>
+
+        <div class="career">
+          <h4 class="career__head">History<em>沿革</em></h4>
+          <ol class="career__list">
+            <li><span class="career__year">1973</span><span class="career__text">早川フォトスタジオとして創業</span></li>
+            <li><span class="career__year">1978</span><span class="career__text">法人化、有限会社化</span></li>
+            <li><span class="career__year">1999</span><span class="career__text">ヤマトコピーセンター事業を譲受</span></li>
+            <li><span class="career__year">2004</span><span class="career__text">スキャン・コピー・写真の3事業を統合</span></li>
+            <li><span class="career__year">2022</span><span class="career__text">事業継続力強化計画認定取得</span></li>
+            <li class="is-latest"><span class="career__year">2024</span><span class="career__text">ISO/IEC 27001:2022 認証取得</span></li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== 05 CONTACT ========== -->
+<section class="section contact" id="contact">
+  <div class="container contact__inner">
+    <div class="contact__head">
+      <p class="section-label section-label--inverse fade-in"><span class="section-label__num">05</span>Contact</p>
+      <h2 class="h-serif h-serif--inverse fade-in">まずは、<br>お気軽に<br>ご相談ください。</h2>
+      <p class="contact__sub fade-in">Feel free to ask us anything.<br>お見積りは無料です。お電話・メール・お問い合わせフォームのいずれでも承ります。</p>
+
+      <ul class="contact__details">
+        <li class="fade-in">
+          <span class="contact__detail-label">Scan &amp; Copy</span>
+          <a href="tel:0792935360" class="contact__tel">079-293-5360</a>
+          <span class="contact__time">平日 8:30〜18:30 ／ 土 8:30〜18:00</span>
+        </li>
+        <li class="fade-in" style="--d:.1s">
+          <span class="contact__detail-label">Photo Studio</span>
+          <a href="tel:0792963895" class="contact__tel">079-296-3895</a>
+          <span class="contact__time">平日 9:00〜18:30</span>
+        </li>
+        <li class="fade-in" style="--d:.2s">
+          <span class="contact__detail-label">Address</span>
+          <span class="contact__addr">〒670-0053<br>兵庫県姫路市南車崎2丁目7番26号</span>
+        </li>
+      </ul>
+    </div>
+
+    <form class="contact-form fade-in" action="#" method="post" novalidate>
+      <p class="contact-form__head">お問い合わせフォーム<em>Inquiry Form</em></p>
+
+      <div class="field">
+        <label for="f-name">お名前 <span class="req">必須</span></label>
+        <input id="f-name" name="name" type="text" required placeholder="姫路 太郎">
+      </div>
+      <div class="field">
+        <label for="f-company">会社名 / 団体名</label>
+        <input id="f-company" name="company" type="text" placeholder="株式会社○○">
+      </div>
+      <div class="field-row">
+        <div class="field">
+          <label for="f-email">メールアドレス <span class="req">必須</span></label>
+          <input id="f-email" name="email" type="email" required placeholder="example@mail.com">
+        </div>
+        <div class="field">
+          <label for="f-tel">電話番号 <span class="req">必須</span></label>
+          <input id="f-tel" name="tel" type="tel" required placeholder="079-000-0000">
+        </div>
+      </div>
+      <div class="field">
+        <label for="f-type">ご相談内容 <span class="req">必須</span></label>
+        <select id="f-type" name="type" required>
+          <option value="">選択してください</option>
+          <option>大判図面スキャン</option>
+          <option>古文書・歴史資料の電子化</option>
+          <option>CADデータ作成</option>
+          <option>写真フィルム / 古写真の復元</option>
+          <option>複写・製本</option>
+          <option>その他</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="f-msg">お問い合わせ内容 <span class="req">必須</span></label>
+        <textarea id="f-msg" name="message" rows="5" required placeholder="原本の種類・サイズ・枚数の概算など、わかる範囲でご記入ください。"></textarea>
+      </div>
+      <button type="submit" class="btn btn--submit">送信する
+        <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+      <p class="contact-form__note">※こちらはデモフォームです。実装時には送信処理を組み込みます。</p>
+    </form>
+  </div>
+</section>
+
+<!-- ========== FOOTER ========== -->
+<footer class="footer">
+  <div class="container footer__inner">
+    <div class="footer__brand">
+      <p class="footer__logo">DACK</p>
+      <p class="footer__name">有限会社ダック</p>
+      <p class="footer__addr">〒670-0053 兵庫県姫路市南車崎2丁目7番26号</p>
+    </div>
+    <nav class="footer__nav">
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#strength">Strength</a>
+      <a href="#profile">Profile</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+  <p class="footer__copy">© 1973–2026 DACK Co., Ltd. All rights reserved.</p>
+</footer>
+
+<script src="script.js" defer></script>
+</body>
+</html>

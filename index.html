@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>有限会社ダック様 HPサンプル 3案比較</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&family=Noto+Sans+JP:wght@400;500;700;900&family=Noto+Serif+JP:wght@500;700&display=swap">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: "Noto Sans JP", sans-serif; color: #0a0a0a; background: #f5f5f5; line-height: 1.85; font-feature-settings: "palt"; }
+  .head { padding: 80px 32px 60px; text-align: center; background: linear-gradient(180deg, #fff 0%, #f5f5f5 100%); }
+  .head__eyebrow { font-family: "Inter", sans-serif; font-size: 11px; font-weight: 700; letter-spacing: .3em; color: #b8864a; text-transform: uppercase; margin-bottom: 16px; }
+  .head__title { font-family: "Noto Serif JP", serif; font-size: clamp(28px, 4vw, 44px); font-weight: 700; line-height: 1.5; margin-bottom: 16px; }
+  .head__sub { color: #555; max-width: 720px; margin: 0 auto; font-size: 15px; }
+  .grid { display: grid; grid-template-columns: 1fr; gap: 28px; max-width: 1400px; margin: 0 auto; padding: 0 32px 80px; }
+  @media (min-width: 900px) { .grid { grid-template-columns: repeat(3, 1fr); } }
+  .card { background: #fff; border: 1px solid rgba(0,0,0,.08); border-radius: 16px; overflow: hidden; transition: transform .35s ease, box-shadow .35s ease; display: flex; flex-direction: column; }
+  .card:hover { transform: translateY(-6px); box-shadow: 0 24px 60px rgba(0,0,0,.12); }
+  .card__preview { aspect-ratio: 4/3; position: relative; overflow: hidden; display: flex; align-items: center; justify-content: center; padding: 32px; }
+
+  /* Sample 1 preview */
+  .preview-01 { background: linear-gradient(180deg, #ffffff 0%, #f7f7f7 100%); }
+  .preview-01::before { content: ""; position: absolute; inset: 0; background-image: linear-gradient(rgba(0,0,0,.04) 1px,transparent 1px), linear-gradient(90deg, rgba(0,0,0,.04) 1px,transparent 1px); background-size: 24px 24px; }
+  .preview-01 .demo { position: relative; z-index: 2; text-align: center; }
+  .preview-01 .demo h3 { font-family: "Noto Serif JP", serif; font-size: clamp(22px, 2.6vw, 32px); font-weight: 700; line-height: 1.4; color: #0a0a0a; }
+  .preview-01 .demo h3 em { font-style: normal; color: #b8864a; display: block; }
+  .preview-01 .demo small { font-family: "Inter", sans-serif; font-size: 10px; letter-spacing: .3em; color: #b8864a; text-transform: uppercase; display: block; margin-bottom: 10px; }
+
+  /* Sample 2 preview */
+  .preview-02 { background: linear-gradient(180deg, #fbf8f1 0%, #f5efe3 100%); }
+  .preview-02::before { content: ""; position: absolute; top: 15%; right: 12%; width: 60px; height: 60px; border: 2px solid #8b3a2f; border-radius: 50%; display: flex; align-items: center; justify-content: center; }
+  .preview-02 .demo { position: relative; z-index: 2; text-align: center; }
+  .preview-02 .demo h3 { font-family: "Noto Serif JP", serif; font-size: clamp(20px, 2.4vw, 28px); font-weight: 700; line-height: 1.6; letter-spacing: .04em; color: #2b1f18; }
+  .preview-02 .demo h3 em { font-style: italic; color: #8b3a2f; display: block; }
+  .preview-02 .demo small { font-family: "Noto Serif JP", serif; font-style: italic; font-size: 12px; color: #8b3a2f; display: block; margin-bottom: 10px; letter-spacing: .04em; }
+
+  /* Sample 3 preview */
+  .preview-03 { background: #0a1929; }
+  .preview-03::before { content: ""; position: absolute; inset: 0; background-image: linear-gradient(rgba(0, 217, 255, .08) 1px,transparent 1px), linear-gradient(90deg, rgba(0, 217, 255, .08) 1px,transparent 1px); background-size: 24px 24px; }
+  .preview-03::after { content: ""; position: absolute; left: 0; right: 0; height: 1.5px; top: 50%; background: linear-gradient(90deg, transparent, #00d9ff, transparent); opacity: .6; }
+  .preview-03 .demo { position: relative; z-index: 2; text-align: center; }
+  .preview-03 .demo h3 { font-family: "Noto Sans JP", sans-serif; font-size: clamp(22px, 2.8vw, 32px); font-weight: 900; line-height: 1.3; color: #fff; }
+  .preview-03 .demo h3 em { font-style: normal; color: #00d9ff; text-shadow: 0 0 16px rgba(0,217,255,.5); }
+  .preview-03 .demo small { font-family: "JetBrains Mono", monospace; font-size: 10px; letter-spacing: .2em; color: #00d9ff; display: block; margin-bottom: 10px; text-transform: uppercase; }
+
+  .card__body { padding: 32px; display: flex; flex-direction: column; gap: 16px; flex-grow: 1; }
+  .card__num { font-family: "Inter", sans-serif; font-size: 11px; font-weight: 700; letter-spacing: .25em; color: #b8864a; text-transform: uppercase; }
+  .card__title { font-family: "Noto Serif JP", serif; font-size: 22px; font-weight: 700; line-height: 1.5; }
+  .card__title em { display: block; font-family: "Inter", sans-serif; font-style: italic; font-size: 13px; font-weight: 500; letter-spacing: .04em; color: #999; margin-top: 4px; }
+  .card__desc { font-size: 13px; line-height: 1.85; color: #555; flex-grow: 1; }
+  .tags { display: flex; flex-wrap: wrap; gap: 6px; }
+  .tag { font-family: "Inter", sans-serif; font-size: 10px; font-weight: 600; letter-spacing: .08em; padding: 4px 10px; border: 1px solid rgba(0,0,0,.12); border-radius: 999px; color: #555; }
+  .swatch { display: flex; gap: 4px; margin-top: 4px; }
+  .swatch span { width: 24px; height: 24px; border-radius: 50%; border: 1px solid rgba(0,0,0,.08); }
+  .card__cta { display: inline-flex; align-items: center; justify-content: center; gap: 8px; background: #0a0a0a; color: #fff; padding: 14px 24px; border-radius: 999px; font-family: "Inter", sans-serif; font-size: 13px; font-weight: 600; letter-spacing: .04em; text-decoration: none; transition: background .35s ease, transform .35s ease; margin-top: 8px; }
+  .card__cta:hover { background: #1a1a1a; transform: translateY(-2px); }
+
+  .foot { text-align: center; padding: 40px 32px 80px; color: #777; font-size: 13px; }
+</style>
+</head>
+<body>
+
+<header class="head">
+  <p class="head__eyebrow">Dack Co., Ltd. · Website Renewal Proposal</p>
+  <h1 class="head__title">有限会社ダック様<br>HPブラッシュアップ提案 ／ 3案ご提示</h1>
+  <p class="head__sub">現行サイトの構成・コンテンツ・画像を踏襲しつつ、3つの異なるデザイン方向でご提案します。それぞれの想定ターゲットと世界観をご確認のうえ、貴社の方向性に合うものをお選びください。</p>
+</header>
+
+<div class="grid">
+
+  <article class="card">
+    <a href="dack-hp-sample/index.html" class="card__preview preview-01">
+      <div class="demo">
+        <small>· Sample 01 ·</small>
+        <h3>傷めずに、<em>電子化する。</em></h3>
+      </div>
+    </a>
+    <div class="card__body">
+      <p class="card__num">Sample 01 · Stylish Corporate</p>
+      <h2 class="card__title">Minimal Editorial<em>ミニマル・エディトリアル</em></h2>
+      <p class="card__desc">白70%・黒25%・ゴールド5%のミニマル配色と明朝大見出しで、海外ハイエンドブランドの世界観。<strong>幅広い顧客層に好印象を与える万能型</strong>。受注獲得の本命候補。</p>
+      <div class="swatch"><span style="background:#fff"></span><span style="background:#0a0a0a"></span><span style="background:#b8864a"></span><span style="background:#f7f7f7"></span></div>
+      <div class="tags">
+        <span class="tag">明朝主体</span>
+        <span class="tag">セクション番号</span>
+        <span class="tag">縦長LP</span>
+        <span class="tag">幅広い顧客</span>
+      </div>
+      <a href="dack-hp-sample/index.html" class="card__cta">サンプル01を開く →</a>
+    </div>
+  </article>
+
+  <article class="card">
+    <a href="dack-hp-sample-02/index.html" class="card__preview preview-02">
+      <div class="demo">
+        <small>· Memory Atelier ·</small>
+        <h3>色褪せた一枚に、<em>もう一度光を。</em></h3>
+      </div>
+    </a>
+    <div class="card__body">
+      <p class="card__num" style="color:#8b3a2f">Sample 02 · Memory Atelier</p>
+      <h2 class="card__title">和情緒・想い出の工房<em>Memory Atelier — 想い出を、もう一度。</em></h2>
+      <p class="card__desc">和紙ベージュ・弁柄朱・金茶の伝統色と明朝書体。<strong>終活・家系図・写真復元</strong>などの個人顧客に強く響く、温かみと文化的奥行きのあるデザイン。</p>
+      <div class="swatch"><span style="background:#fbf8f1"></span><span style="background:#8b3a2f"></span><span style="background:#d4a574"></span><span style="background:#2b1f18"></span></div>
+      <div class="tags">
+        <span class="tag">和の高級感</span>
+        <span class="tag">写真主役</span>
+        <span class="tag">お客様の声</span>
+        <span class="tag">個人B2C</span>
+      </div>
+      <a href="dack-hp-sample-02/index.html" class="card__cta">サンプル02を開く →</a>
+    </div>
+  </article>
+
+  <article class="card">
+    <a href="dack-hp-sample-03/index.html" class="card__preview preview-03">
+      <div class="demo">
+        <small>// Industrial Precision</small>
+        <h3>0.3秒/枚。<br>A1図面、<em>15m長。</em></h3>
+      </div>
+    </a>
+    <div class="card__body">
+      <p class="card__num" style="color:#0099b8">Sample 03 · Industrial Precision</p>
+      <h2 class="card__title">産業精度・ドキュメントDX<em>Industrial Precision — スキャンを、インフラに。</em></h2>
+      <p class="card__desc">鉄紺・シアン蛍光・モノスペース書体。<strong>自治体・建設・製造業・BCP担当</strong>へ向けたテック工業系。スペック数値とセキュリティ認証を前面に。</p>
+      <div class="swatch"><span style="background:#0a1929"></span><span style="background:#00d9ff"></span><span style="background:#ffd60a"></span><span style="background:#f4f6f8"></span></div>
+      <div class="tags">
+        <span class="tag">数値訴求</span>
+        <span class="tag">青焼きグリッド</span>
+        <span class="tag">ISO/BCP</span>
+        <span class="tag">法人B2B</span>
+      </div>
+      <a href="dack-hp-sample-03/index.html" class="card__cta">サンプル03を開く →</a>
+    </div>
+  </article>
+
+</div>
+
+<p class="foot">© 2026 ダック様HPリニューアル提案 ／ 3案ご提示</p>
+
+</body>
+</html>
